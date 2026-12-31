@@ -2,7 +2,6 @@
   "itemGroup.iceandfire.items": "冰火传说丨物品",
   "itemGroup.iceandfire.blocks": "冰火传说丨方块",
   "iceandfire.empty": "空",
-
   "block.iceandfire.lectern": "手稿誊写桌",
   "block.iceandfire.podium": "展台",
   "block.iceandfire.podium_oak": "橡木展台",
@@ -11,6 +10,10 @@
   "block.iceandfire.podium_jungle": "从林木展台",
   "block.iceandfire.podium_acacia": "金合欢木展台",
   "block.iceandfire.podium_dark_oak": "深色橡木展台",
+  "block.iceandfire.podium_crimson": "绯红木展台",
+  "block.iceandfire.podium_warped": "诡异木展台",
+  "block.iceandfire.podium_mangrove": "红树木展台",
+  "block.iceandfire.podium_cherry": "樱花木展台",
   "block.iceandfire.fire_lily": "烈焰百合",
   "block.iceandfire.frost_lily": "寒冰百合",
   "block.iceandfire.lightning_lily": "闪电百合",
@@ -18,8 +21,10 @@
   "block.iceandfire.silver_pile": "银堆",
   "block.iceandfire.copper_pile": "铜堆",
   "block.iceandfire.silver_ore": "银矿石",
+  "block.iceandfire.deepslate_silver_ore": "深层银矿石",
   "block.iceandfire.sapphire_ore": "蓝宝石矿石",
   "block.iceandfire.silver_block": "银块",
+  "block.iceandfire.raw_silver_block": "粗银块",
   "block.iceandfire.sapphire_block": "蓝宝石块",
   "block.iceandfire.chared_dirt": "炎焚泥土",
   "block.iceandfire.chared_grass": "炎焚草方块",
@@ -131,6 +136,7 @@
   "item.iceandfire.manuscript": "手稿",
   "item.iceandfire.sapphire_gem": "蓝宝石",
   "item.iceandfire.amythest_gem": "紫水晶",
+  "item.iceandfire.raw_silver": "粗银",
   "item.iceandfire.silver_ingot": "银锭",
   "item.iceandfire.silver_nugget": "银粒",
   "item.iceandfire.copper_nugget": "铜粒",
@@ -377,7 +383,7 @@
   "item.iceandfire.hippogryph_talon.desc_0": "§6稀有掉落物§r",
   "item.iceandfire.hippogryph_sword": "骏鹰爪剑",
   "item.iceandfire.hippogryph_sword.desc_0": "必定触发横扫攻击，造成额外伤害",
-  "item.iceandfire.hippogryph_sword.desc_1": "Every use of it is a sweeping attack",
+  "item.iceandfire.hippogryph_sword.desc_1": "每次使用都会触发横扫攻击",
   "item.iceandfire.cyclops_eye": "巨人独眼",
   "item.iceandfire.cyclops_eye.desc_0": "范围效果型武器",
   "item.iceandfire.cyclops_eye.desc_1": "手持时向周围敌人施加虚弱效果",
@@ -404,7 +410,7 @@
   "item.iceandfire.amphithere_macuahuitl.desc_0": "把实体挑飞并摔下来",
   "item.iceandfire.amphithere_macuahuitl.desc_1": "能使受攻击者无力举盾抵挡",
   "item.iceandfire.tide_trident": "海潮三叉戟",
-  "item.iceandfire.tide_trident_inventory": "Tide Trident",
+  "item.iceandfire.tide_trident_inventory": "海潮三叉戟",
   "item.iceandfire.tide_trident.desc_0": "强大的三叉戟类武器",
   "item.iceandfire.tide_trident.desc_1": "能贯穿多个敌人",
   "item.iceandfire.hippogryph_skull": "骏鹰颅骨",
@@ -422,14 +428,14 @@
   "item.iceandfire.dread_queen_staff": "悚怖女皇权杖",
   "item.iceandfire.weezer_blue_album": "Weezer",
   "item.iceandfire.weezer_blue_album.desc_0": "Weezer",
-  "item.iceandfire.dragon_debug_stick": "Dragon Debug Stick",
-  "item.iceandfire.dragon_debug_stick.desc_0": "For developer use only...",
-  "item.iceandfire.dread_shard": "Dread Shard",
+  "item.iceandfire.dragon_debug_stick": "龙调试棒",
+  "item.iceandfire.dragon_debug_stick.desc_0": "仅供开发者使用...",
+  "item.iceandfire.dread_shard": "悚怖碎片",
   "item.iceandfire.dread_key": "§b陵主之钥§r",
   "item.iceandfire.hydra_fang": "九头蛇毒牙",
   "item.iceandfire.hydra_heart": "九头蛇心脏",
   "item.iceandfire.cannoli": "§6奶油甜馅煎饼卷§r",
-  "item.iceandfire.cannoli.desc": "\"You may encounter dragons or ruffians\"",
+  "item.iceandfire.cannoli.desc": "\"你可能会遇到龙或恶棍\"",
   "item.iceandfire.hydra_heart.desc_0": "在快捷栏中时，会持续为持有者附加生命恢复的效果",
   "item.iceandfire.hydra_heart.desc_1": "效果等级则取决于持有者受伤的严重程度",
   "item.iceandfire.hydra_arrow": "九头蛇毒箭",
@@ -513,7 +519,6 @@
   "item.iceandfire.banner_pattern_troll.desc": "食人妖徽标",
   "item.iceandfire.banner_pattern_dread": "旗帜图案",
   "item.iceandfire.banner_pattern_dread.desc": "悚怖髑髅徽标",
-
   "entity.iceandfire.dragon_multipart": "龙体",
   "entity.iceandfire.multipart": "身躯",
   "entity.iceandfire.hydra_multipart": "九头蛇颈",
@@ -526,6 +531,7 @@
   "entity.iceandfire.dragon_skull": "飞龙颅骨",
   "entity.iceandfire.fire_dragon_charge": "龙炎弹",
   "entity.iceandfire.ice_dragon_charge": "龙霜弹",
+  "entity.iceandfire.lightning_dragon_charge": "龙雷弹",
   "entity.iceandfire.hippogryph": "骏鹰",
   "entity.iceandfire.hippogryph_egg": "骏鹰蛋",
   "entity.iceandfire.hippogryph.black": "黑色骏鹰",
@@ -565,6 +571,7 @@
   "entity.iceandfire.myrmex_royal": "恐蚁皇族",
   "entity.iceandfire.myrmex_egg": "恐蚁卵",
   "entity.iceandfire.amphithere": "翼蚺",
+  "entity.iceandfire.amphithere_arrow": "翼蚺羽箭",
   "entity.iceandfire.sea_serpent": "海蟒",
   "entity.iceandfire.sea_serpent_bubbles": "海蟒水泡",
   "entity.iceandfire.sea_serpent_arrow": "潮汐之箭",
@@ -690,7 +697,6 @@
   "amphithere.command.0": "这条翼蚺起身活动。",
   "amphithere.command.1": "这条翼蚺坐下休息。",
   "amphithere.command.2": "这条翼蚺跟随着你。",
-
   "container.lectern.no_bestiary": "没有可增加的篇目了。",
   "container.lectern.costs": "消耗：",
   "container.lectern.manuscript.many": "%s张手稿",
@@ -725,7 +731,7 @@
   "bestiary.lightningdragon": "电龙",
   "bestiary.lightningdragonegg": "电龙蛋",
   "bestiary.ghost": "幽灵",
-  "lectern.nopages": "No new information can be added.",
+  "lectern.nopages": "无法再添加新信息。",
   "silvertools.hurt": "+2 亡灵克制",
   "myrmextools.hurt": "+4 蠕虫与非节肢克制",
   "myrmextools.poison": "中毒10秒",
@@ -749,7 +755,6 @@
   "message.iceandfire.dragonGrown": "这条龙成长到了阶段",
   "message.iceandfire.dragonGrownEnd": "！",
   "message.iceandfire.dragonGrownName": "成长到了阶段",
-
   "death.attack.dragon.0": "%s被龙撕成了两半",
   "death.attack.dragon.1": "%s被龙扯成了碎片",
   "death.attack.dragon.2": "%s用自己的身体喂饱了龙",
@@ -780,15 +785,12 @@
   "death.attack.dragon_lightning.attacker_0": "%s承受了%s过分热情的充电",
   "death.attack.dragon_lightning.attacker_1": "%s遭受了%s的雷霆一击",
   "death.attack.dragon_lightning.attacker_2": "%s被%s狠狠地电了一下",
-
   "key.dragon_strike": "发动龙袭",
   "key.dragon_fireAttack": "喷吐龙息",
   "key.dragon_down": "进行龙降",
   "key.dragon_change_view": "调整第三人称视角以便骑乘",
-
   "tc.aspect.mythus": "神秘生灵",
   "tc.aspect.draco": "龙",
-
   "advancements.iceandfire.root.title": "寒冰与烈火",
   "advancements.iceandfire.root.description": "来到魔法生物栖息的世界",
   "advancements.iceandfire.bestiary.title": "记载怪兽的书籍",
@@ -941,7 +943,6 @@
   "block.minecraft.banner.fire.green": "绿色火龙纹章",
   "block.minecraft.banner.fire.red": "红色火龙纹章",
   "block.minecraft.banner.fire.black": "黑色火龙纹章",
-
   "block.minecraft.banner.ice.white": "白色冰龙纹章",
   "block.minecraft.banner.ice.orange": "橙色冰龙纹章",
   "block.minecraft.banner.ice.magenta": "品红冰龙纹章",
@@ -958,7 +959,6 @@
   "block.minecraft.banner.ice.green": "绿色冰龙纹章",
   "block.minecraft.banner.ice.red": "红色冰龙纹章",
   "block.minecraft.banner.ice.black": "黑色冰龙纹章",
-
   "block.minecraft.banner.lightning.white": "白色电龙纹章",
   "block.minecraft.banner.lightning.orange": "橙色电龙纹章",
   "block.minecraft.banner.lightning.magenta": "品红电龙纹章",
@@ -975,7 +975,6 @@
   "block.minecraft.banner.lightning.green": "绿色电龙纹章",
   "block.minecraft.banner.lightning.red": "红色电龙纹章",
   "block.minecraft.banner.lightning.black": "黑色电龙纹章",
-
   "block.minecraft.banner.fire_head.white": "白色火龙首徽标",
   "block.minecraft.banner.fire_head.orange": "橙色火龙首徽标",
   "block.minecraft.banner.fire_head.magenta": "品红火龙首徽标",
@@ -992,7 +991,6 @@
   "block.minecraft.banner.fire_head.green": "绿色火龙首徽标",
   "block.minecraft.banner.fire_head.red": "红色火龙首徽标",
   "block.minecraft.banner.fire_head.black": "黑色火龙首徽标",
-
   "block.minecraft.banner.ice_head.white": "白色冰龙首徽标",
   "block.minecraft.banner.ice_head.orange": "橙色冰龙首徽标",
   "block.minecraft.banner.ice_head.magenta": "品红冰龙首徽标",
@@ -1009,7 +1007,6 @@
   "block.minecraft.banner.ice_head.green": "绿色冰龙首徽标",
   "block.minecraft.banner.ice_head.red": "红色冰龙首徽标",
   "block.minecraft.banner.ice_head.black": "黑色冰龙首徽标",
-
   "block.minecraft.banner.lightning_head.white": "白色电龙首徽标",
   "block.minecraft.banner.lightning_head.orange": "橙色电龙首徽标",
   "block.minecraft.banner.lightning_head.magenta": "品红电龙首徽标",
@@ -1026,7 +1023,6 @@
   "block.minecraft.banner.lightning_head.green": "绿色电龙首徽标",
   "block.minecraft.banner.lightning_head.red": "红色电龙首徽标",
   "block.minecraft.banner.lightning_head.black": "黑色电龙首徽标",
-
   "block.minecraft.banner.gorgon.white": "白色蛇发女妖徽标",
   "block.minecraft.banner.gorgon.orange": "橙色蛇发女妖徽标",
   "block.minecraft.banner.gorgon.magenta": "品红蛇发女妖徽标",
@@ -1043,7 +1039,6 @@
   "block.minecraft.banner.gorgon.green": "绿色蛇发女妖徽标",
   "block.minecraft.banner.gorgon.red": "红色蛇发女妖徽标",
   "block.minecraft.banner.gorgon.black": "黑色蛇发女妖徽标",
-
   "block.minecraft.banner.fae.white": "白色仙灵纹章",
   "block.minecraft.banner.fae.orange": "橙色仙灵纹章",
   "block.minecraft.banner.fae.magenta": "品红仙灵纹章",
@@ -1060,7 +1055,6 @@
   "block.minecraft.banner.fae.green": "绿色仙灵纹章",
   "block.minecraft.banner.fae.red": "红色仙灵纹章",
   "block.minecraft.banner.fae.black": "黑色仙灵纹章",
-
   "block.minecraft.banner.hippogryph_head.white": "白色骏鹰首纹章",
   "block.minecraft.banner.hippogryph_head.orange": "橙色骏鹰首纹章",
   "block.minecraft.banner.hippogryph_head.magenta": "品红骏鹰首纹章",
@@ -1077,7 +1071,6 @@
   "block.minecraft.banner.hippogryph_head.green": "绿色骏鹰首纹章",
   "block.minecraft.banner.hippogryph_head.red": "红色骏鹰首纹章",
   "block.minecraft.banner.hippogryph_head.black": "黑色骏鹰首纹章",
-
   "block.minecraft.banner.hippocampus.white": "白色海马纹章",
   "block.minecraft.banner.hippocampus.orange": "橙色海马纹章",
   "block.minecraft.banner.hippocampus.magenta": "品红海马纹章",
@@ -1094,7 +1087,6 @@
   "block.minecraft.banner.hippocampus.green": "绿色海马纹章",
   "block.minecraft.banner.hippocampus.red": "红色海马纹章",
   "block.minecraft.banner.hippocampus.black": "黑色海马纹章",
-
   "block.minecraft.banner.mermaid.white": "白色人鱼徽标",
   "block.minecraft.banner.mermaid.orange": "橙色人鱼徽标",
   "block.minecraft.banner.mermaid.magenta": "品红人鱼徽标",
@@ -1111,7 +1103,6 @@
   "block.minecraft.banner.mermaid.green": "绿色人鱼徽标",
   "block.minecraft.banner.mermaid.red": "红色人鱼徽标",
   "block.minecraft.banner.mermaid.black": "黑色人鱼徽标",
-
   "block.minecraft.banner.troll.white": "白色食人妖徽标",
   "block.minecraft.banner.troll.orange": "橙色食人妖徽标",
   "block.minecraft.banner.troll.magenta": "品红食人妖徽标",
@@ -1128,7 +1119,6 @@
   "block.minecraft.banner.troll.green": "绿色食人妖徽标",
   "block.minecraft.banner.troll.red": "红色食人妖徽标",
   "block.minecraft.banner.troll.black": "黑色食人妖徽标",
-
   "block.minecraft.banner.eye.white": "白色独眼徽标",
   "block.minecraft.banner.eye.orange": "橙色独眼徽标",
   "block.minecraft.banner.eye.magenta": "品红独眼徽标",
@@ -1145,7 +1135,6 @@
   "block.minecraft.banner.eye.green": "绿色独眼徽标",
   "block.minecraft.banner.eye.red": "红色独眼徽标",
   "block.minecraft.banner.eye.black": "黑色独眼徽标",
-
   "block.minecraft.banner.feather.white": "白色翎羽纹章",
   "block.minecraft.banner.feather.orange": "橙色翎羽纹章",
   "block.minecraft.banner.feather.magenta": "品红翎羽纹章",
@@ -1162,7 +1151,6 @@
   "block.minecraft.banner.feather.green": "绿色翎羽纹章",
   "block.minecraft.banner.feather.red": "红色翎羽纹章",
   "block.minecraft.banner.feather.black": "黑色翎羽纹章",
-
   "block.minecraft.banner.bird.white": "白色泽鹗徽标",
   "block.minecraft.banner.bird.orange": "橙色泽鹗徽标",
   "block.minecraft.banner.bird.magenta": "品红泽鹗徽标",
@@ -1179,7 +1167,6 @@
   "block.minecraft.banner.bird.green": "绿色泽鹗徽标",
   "block.minecraft.banner.bird.red": "红色泽鹗徽标",
   "block.minecraft.banner.bird.black": "黑色泽鹗徽标",
-
   "block.minecraft.banner.amphithere.white": "白色翼蚺纹章",
   "block.minecraft.banner.amphithere.orange": "橙色翼蚺纹章",
   "block.minecraft.banner.amphithere.magenta": "品红翼蚺纹章",
@@ -1196,7 +1183,6 @@
   "block.minecraft.banner.amphithere.green": "绿色翼蚺纹章",
   "block.minecraft.banner.amphithere.red": "红色翼蚺纹章",
   "block.minecraft.banner.amphithere.black": "黑色翼蚺纹章",
-
   "block.minecraft.banner.sea_serpent.white": "白色海蟒徽标",
   "block.minecraft.banner.sea_serpent.orange": "橙色海蟒徽标",
   "block.minecraft.banner.sea_serpent.magenta": "品红海蟒徽标",
@@ -1213,7 +1199,6 @@
   "block.minecraft.banner.sea_serpent.green": "绿色海蟒徽标",
   "block.minecraft.banner.sea_serpent.red": "红色海蟒徽标",
   "block.minecraft.banner.sea_serpent.black": "黑色海蟒徽标",
-
   "block.minecraft.banner.weezer.white": "白色Weezer纹章",
   "block.minecraft.banner.weezer.orange": "橙色Weezer纹章",
   "block.minecraft.banner.weezer.magenta": "品红Weezer纹章",
@@ -1230,7 +1215,6 @@
   "block.minecraft.banner.weezer.green": "绿色Weezer纹章",
   "block.minecraft.banner.weezer.red": "红色Weezer纹章",
   "block.minecraft.banner.weezer.black": "黑色Weezer纹章",
-
   "block.minecraft.banner.dread.white": "白色悚怖髑髅徽标",
   "block.minecraft.banner.dread.orange": "橙色悚怖髑髅徽标",
   "block.minecraft.banner.dread.magenta": "品红悚怖髑髅徽标",
@@ -1247,7 +1231,6 @@
   "block.minecraft.banner.dread.green": "绿色悚怖髑髅徽标",
   "block.minecraft.banner.dread.red": "红色悚怖髑髅徽标",
   "block.minecraft.banner.dread.black": "黑色悚怖髑髅徽标",
-
   "iceandfire.sound.subtitle.ghost_attack": "幽灵：攻击",
   "iceandfire.sound.subtitle.ghost_idle": "幽灵：呼气",
   "iceandfire.sound.subtitle.ghost_hurt": "幽灵：受伤",
@@ -1340,5 +1323,6 @@
   "iceandfire.sound.subtitle.icedragon_hurt": "冰龙：受伤",
   "iceandfire.sound.subtitle.icedragon_death": "冰龙：死亡",
   "iceandfire.sound.subtitle.dragonegg_hatch": "龙蛋：孵化",
-  "iceandfire.sound.subtitle.dragonflute": "龙歌长笛奏响"
+  "iceandfire.sound.subtitle.dragonflute": "龙歌长笛奏响",
+  "bestiary_gui": "异兽手记"
 }
